@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+.input-date {
+    display: flex;
+    gap: 4px;
+}
+
+.input-date input {
+    height: 24px;
+    width: 122px;
+}
+
+.input-date button {
+    height: 24px;
+    width: 24px;
+
+    display: flex;
+    justify-content: center;
+}
+
+.input-date button img {
+    height: 20px;
+    width: 20px;
+}
+
+.datepicker {
+    width: 150px;
+}
+
+.datepicker-month-year {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.text-month-year {
+    text-align: center;
+}
+
+.left-arrow {
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+}
+
+.right-arrow {
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+}
+
+.left-arrow img {
+    height: 24px;
+    width: 24px;
+}
+
+.right-arrow img {
+    height: 24px;
+    width: 24px;
+}
+
+table {
+    border: 1px solid black;
+}
+
+table th {
+    text-align: center;
+}
+
+table td {
+    border: 1px solid black;
+    text-align: center;
+}
